@@ -1,0 +1,35 @@
+package:
+  name: lazy
+  dependencies:
+    - control
+    - foldable-traversable
+    - prelude
+  test:
+    main: Test.Main
+    dependencies:
+      - assert
+      - console
+      - effect
+      - refs
+workspace:
+  packageSet:
+    registry: 77.10.1
+  extraPackages:
+    assert:
+      git: "https://github.com/0x000000000000000000001/pypurs-assert.git"
+      ref: "main"
+    console:
+      git: "https://github.com/0x000000000000000000001/pypurs-console.git"
+      ref: "main"
+    effect:
+      git: "https://github.com/0x000000000000000000001/pypurs-effect.git"
+      ref: "main"
+    foldable-traversable:
+      git: "https://github.com/0x000000000000000000001/pypurs-foldable-traversable.git"
+      ref: "main"
+    prelude:
+      git: "https://github.com/0x000000000000000000001/pypurs-prelude.git"
+      ref: "main"
+    refs:
+      git: "https://github.com/0x000000000000000000001/pypurs-refs.git"
+      ref: "main"
